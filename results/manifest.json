@@ -1,0 +1,44 @@
+[
+  {
+    "file": "results/speed_baseline.json",
+    "source_run": "speed_tracking_20261121/trial_5h/training/eval_baseline",
+    "source_filename": "evaluation.json",
+    "transformation": "Absolute path strings reduced to basename; numeric evaluations unchanged.",
+    "sha256": "e7937d3f3735bb655438ae5b766d27a6a97dfd2461278878414a0e3cd157c356"
+  },
+  {
+    "file": "results/speed_final.json",
+    "source_run": "speed_tracking_20261121/trial_5h/training/eval_final",
+    "source_filename": "evaluation.json",
+    "transformation": "Absolute path strings reduced to basename; numeric evaluations unchanged.",
+    "sha256": "e4a338c6d01da0423b82d51f27e6737530889e6db2077bef7f81ca20f1b43967"
+  },
+  {
+    "file": "results/stability_selected.json",
+    "source_run": "rsl_rl/igris_mujoco_getup_stability/20261018_095523_mujoco_getup_stability_8h",
+    "source_filename": "best_stability_heldout_evaluation.json",
+    "transformation": "Absolute path strings reduced to basename; numeric evaluations unchanged.",
+    "sha256": "d6e112701379d7c35accc63410975324076e46a4d02bafe51a406300591ac43e"
+  },
+  {
+    "file": "results/stability_final.json",
+    "source_run": "rsl_rl/igris_mujoco_getup_stability/20261018_095523_mujoco_getup_stability_8h",
+    "source_filename": "final_stability_evaluation.json",
+    "transformation": "Absolute path strings reduced to basename; numeric evaluations unchanged.",
+    "sha256": "fd6a2c42fea086c1f390c021f7b93ed799035ee02444a18e5683e9a658faaa42"
+  },
+  {
+    "file": "results/roll_heldout.json",
+    "source_run": "mujoco_roll_20261130/train_4h",
+    "source_filename": "heldout_evaluation.json",
+    "transformation": "Absolute path strings reduced to basename; numeric evaluations unchanged.",
+    "sha256": "42939b25d76dbd03668d11d65512e4ecf9e82ec39f0bbe38ed05d535ac5f9bbb"
+  },
+  {
+    "file": "results/seated_heldout.json",
+    "source_run": "seated_curriculum_20261130/train_2h",
+    "source_filename": "heldout_evaluations.json",
+    "transformation": "Absolute path strings reduced to basename; numeric evaluations unchanged.",
+    "sha256": "2936b4e7c91e4814d38f7e1988018b03ebc063c527397f7065ea5276b847d64a"
+  }
+]
